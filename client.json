@@ -3,7 +3,9 @@
   "client_name": "Director",
   "redirect_uris": [
     "http://127.0.0.1:8765/oauth/elevenlabs/callback",
-    "http://127.0.0.1:8799/oauth/elevenlabs/callback"
+    "http://127.0.0.1:8799/oauth/elevenlabs/callback",
+    "http://127.0.0.1:8765/oauth/suno/callback",
+    "http://127.0.0.1:8799/oauth/suno/callback"
   ],
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
