@@ -1,3 +1,7 @@
+<!-- universal-workflow:pointer:start -->
+**Agent entry point** · Load [WORKFLOW.md](WORKFLOW.md) and the project adapter before work. The approved universal procedure supersedes older embedded summaries. Preserve local safety and release controls.
+<!-- universal-workflow:pointer:end -->
+
 <!-- github-decision-privacy:start -->
 ## GitHub privacy and decision records
 
@@ -8,3 +12,4 @@ Apply this rule to public and private repositories, including files, commits, is
 - Use repository-relative paths, environment variables or generic placeholders. Omit local directories, usernames, hostnames, private addresses, machine-specific setup and secrets. Reference a safe project artifact for evidence.
 - Before publishing, inspect the full diff, commit message, outgoing text and attachments. Redact private details or keep the affected material local. Publish only the context needed to continue the work.
 <!-- github-decision-privacy:end -->
+
